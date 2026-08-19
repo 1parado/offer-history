@@ -9,6 +9,6 @@ Hangzhou - Daita
 
 <img width="616" height="961" alt="image" src="https://github.com/user-attachments/assets/b4f2528b-3ce2-4749-8cba-d36841616622" />
 
-Shanghai - QiNiu ( Couldn't participate due to a scheduling conflict.)
+Shanghai - QiNiu 
 
 <img width="574" height="903" alt="image" src="https://github.com/user-attachments/assets/839ba903-5f37-48da-b873-337d8c83f538" />
